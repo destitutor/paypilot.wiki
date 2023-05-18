@@ -3,6 +3,7 @@
 - [[User Scenarios]]
 - [[API Documentation]]
 - [[Error Codes]]
+- [[ERD]]
 
 ## 📚 Ground Rule
 - [[Coding Convention]]
