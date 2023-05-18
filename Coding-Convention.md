@@ -3,11 +3,11 @@
 # IntelliJ
 ## 코딩 컨벤션 적용 방법
 1. [이곳](https://github.com/naver/hackday-conventions-java/blob/master/rule-config/naver-intellij-formatter.xml)에서 `naver-intellij-formatter.xml`을 다운로드 한다.
-2. File > Settings(단축키 Shift+Alt+S) 메뉴로 이동해서 Editor > Code Style > Java 항목으로 이동한다.
-3. Scheme 항목의 오른쪽에 있는 톱니바퀴 아이콘을 클릭한다.
-4. Import Scheme > IntelliJ IDEA Code Style XML을 선택한다.
+2. [File > Settings](단축키 Shift+Alt+S) 메뉴로 이동해서 [Editor > Code Style > Java] 항목으로 이동한다.
+3. [Scheme] 항목의 오른쪽에 있는 톱니바퀴 아이콘을 클릭한다.
+4. [Import Scheme > IntelliJ IDEA Code Style XML]을 선택한다.
 5. 1에서 다운로드한 `naver-intellij-formatter.xml` 파일을 선택한 후 [OK] 버튼을 누른다.
 
 ## 저장할 때마다 코딩 컨벤션 자동으로 적용하기
-1. File > Settings(단축키 Shift+Alt+S) 메뉴로 이동해서 Tools > Actions on Save 항목으로 이동한다.
+1. [File > Settings](단축키 Shift+Alt+S) 메뉴로 이동해서 [Tools > Actions on Save] 항목으로 이동한다.
 2. 'Reformat code(저장 시 자동으로 포맷 적용)'와 'Optimize imports(저장 시 사용하지 않는 import 제거)'에 체크한다.
