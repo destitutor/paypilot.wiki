@@ -11,7 +11,7 @@
 - [[Branch Strategy]]
 - [[PR Convention]]
 
-## 🛼 Agile Process
+## 🤝 Agile Process
 ## 🏃‍ Sprint 1 2023.00.00 - 2023.00.00
 <details>
 <summary>👨‍👨‍👧‍👦 Meeting</summary>
