@@ -1,5 +1,7 @@
+![](https://i.imgur.com/t3e0wtg.png)
+
 # Github Flow
-우리는 Github Flow를 기반으로 한 브랜치 전략을 사용하고 있습니다. Github Flow는 간단하고 직관적인 전략으로 개발 팀의 생산성을 높이는 데 도움이 됩니다.
+저희는 Github Flow를 기반으로 한 브랜치 전략을 사용하고 있습니다. Github Flow는 간단하고 직관적인 전략으로 개발 팀의 생산성을 높이는 데 도움이 됩니다.
 
 1. **Master Branch:** Master 브랜치는 항상 프로덕션 준비 상태를 유지해야 합니다. 즉, Master 브랜치의 모든 코드는 항상 배포 가능한 상태여야 합니다.
 2. **Feature Branches:** 새로운 기능이나 버그 수정이 필요할 때마다 새로운 브랜치를 생성해야 합니다. 이 브랜치는 Master 브랜치에서 분기해야 하며, 이름은 관련 작업을 명확하게 설명해야 합니다(예: 'add-transfer-limit').
