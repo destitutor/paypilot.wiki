@@ -10,6 +10,7 @@
 - [[Commit Convention]]
 - [[Branch Strategy]]
 - [[PR Convention]]
+- [[Package Convention]]
 
 ## 🤝 Agile Process
 ## 🏃‍ Sprint 1 2023.00.00 - 2023.00.00
